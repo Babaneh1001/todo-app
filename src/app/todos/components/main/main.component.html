@@ -1,0 +1,9 @@
+<section class="main">
+  <ul class="todo-list">
+    @for (todo of visibleTodos(); track todo.id){
+      <li>
+        {{ todo.text }}
+      </li>
+    }
+  </ul>
+</section>
